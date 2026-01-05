@@ -1,5 +1,5 @@
 import re
-s='Ankita @ Mishra # 1234'
+s='Ankita @ Mishra # 1234 Python Programming!'
 #to fetch all lower case character
 print(re.findall(r'[a-z]',s))
 
